@@ -1,0 +1,10 @@
+(cl:defpackage mqtt_server-srv
+  (:use )
+  (:export
+   "GETUSERREQUEST"
+   "<GETUSERREQUEST-REQUEST>"
+   "GETUSERREQUEST-REQUEST"
+   "<GETUSERREQUEST-RESPONSE>"
+   "GETUSERREQUEST-RESPONSE"
+  ))
+

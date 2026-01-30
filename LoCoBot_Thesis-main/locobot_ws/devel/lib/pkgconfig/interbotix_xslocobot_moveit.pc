@@ -1,0 +1,8 @@
+prefix=/home/locobot/LoCoBot_Thesis/locobot_ws/devel
+
+Name: interbotix_xslocobot_moveit
+Description: Description of interbotix_xslocobot_moveit
+Version: 0.3.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

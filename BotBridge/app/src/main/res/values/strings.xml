@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BotBridge</string>
+    <string name="initial_description">Your personal robotic assistant, always ready to understand and respond, transforming your command into instant action</string>
+    <string name="start_button">Click here to start</string>
+</resources>

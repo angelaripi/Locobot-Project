@@ -1,0 +1,8 @@
+prefix=/home/locobot/LoCoBot_Thesis/locobot_ws/devel
+
+Name: handover
+Description: Description of handover
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/Constraint_Layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E5EDC7"
+    android:backgroundTint="#E5EDC7"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="394dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="500dp"
+        android:layout_marginTop="150dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#272727"
+            android:fontFamily="sans-serif-light"
+            android:text="Knife"
+            android:textAlignment="center"
+            android:textAllCaps="false"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+            android:textColor="#f6f6e9"
+            android:visibility="visible"
+            tools:layout_editor_absoluteX="436dp"
+            tools:layout_editor_absoluteY="690dp"
+            tools:showIn="@layout/second_activity"
+            tools:visibility="visible" />
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#272727"
+            android:fontFamily="sans-serif-light"
+            android:text="Fork"
+            android:textAlignment="center"
+            android:textAllCaps="false"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+            android:textColor="#f6f6e9"
+            android:visibility="visible"
+            tools:layout_editor_absoluteX="436dp"
+            tools:layout_editor_absoluteY="690dp"
+            tools:showIn="@layout/second_activity"
+            tools:visibility="visible" />
+
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#272727"
+            android:fontFamily="sans-serif-light"
+            android:text="Spoon"
+            android:textAlignment="center"
+            android:textAllCaps="false"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+            android:textColor="#f6f6e9"
+            android:visibility="visible"
+            tools:layout_editor_absoluteX="436dp"
+            tools:layout_editor_absoluteY="690dp"
+            tools:showIn="@layout/second_activity"
+            tools:visibility="visible" />
+
+
+        <Button
+            android:id="@+id/button5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#272727"
+            android:fontFamily="sans-serif-light"
+            android:text="Scissor"
+            android:textAlignment="center"
+            android:textAllCaps="false"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+            android:textColor="#f6f6e9"
+            android:visibility="visible"
+            tools:layout_editor_absoluteX="436dp"
+            tools:layout_editor_absoluteY="690dp"
+            tools:showIn="@layout/second_activity"
+            tools:visibility="visible" />
+
+        <Button
+            android:id="@+id/button6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#272727"
+            android:fontFamily="sans-serif-light"
+            android:text="Remote"
+            android:textAlignment="center"
+            android:textAllCaps="false"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+            android:textColor="#f6f6e9"
+            android:visibility="visible"
+            tools:layout_editor_absoluteX="436dp"
+            tools:layout_editor_absoluteY="690dp"
+            tools:showIn="@layout/second_activity"
+            tools:visibility="visible" />
+
+
+        <Button
+            android:id="@+id/button7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#272727"
+            android:fontFamily="sans-serif-light"
+            android:text="Mouse"
+            android:textAlignment="center"
+            android:textAllCaps="false"
+            android:textAppearance="@style/TextAppearance.AppCompat.Display1"
+            android:textColor="#f6f6e9"
+            android:visibility="visible"
+            tools:layout_editor_absoluteX="436dp"
+            tools:layout_editor_absoluteY="690dp"
+            tools:showIn="@layout/second_activity"
+            tools:visibility="visible" />
+
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/barrier"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="left" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="413dp"
+        android:layout_height="509dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/linearLayout"
+        app:layout_constraintHorizontal_bias="0.546"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.687"
+        android:src="@drawable/download" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="938dp"
+        android:layout_height="wrap_content"
+        android:src="@drawable/obj_app"
+        app:layout_constraintBottom_toTopOf="@+id/linearLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.401" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

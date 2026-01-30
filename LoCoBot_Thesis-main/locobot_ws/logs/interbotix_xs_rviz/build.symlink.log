@@ -1,0 +1,4 @@
+Symlinking /home/rosario/cohan_multi_ws_angi/devel/lib/libinterbotix_xs_rviz.so
+Symlinking /home/rosario/cohan_multi_ws_angi/devel/lib/pkgconfig/interbotix_xs_rviz.pc
+Symlinking /home/rosario/cohan_multi_ws_angi/devel/share/interbotix_xs_rviz/cmake/interbotix_xs_rvizConfig-version.cmake
+Symlinking /home/rosario/cohan_multi_ws_angi/devel/share/interbotix_xs_rviz/cmake/interbotix_xs_rvizConfig.cmake

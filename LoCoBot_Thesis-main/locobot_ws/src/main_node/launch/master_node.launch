@@ -1,0 +1,25 @@
+<launch>
+
+    <arg name="robot_model" default="locobot_wx250s" />
+    <arg name="use_actual" default="True" />
+    <arg name="dof" default="6" />
+
+    <!-- Avvia il nodo master -->
+    <!-- <node pkg="main_node" type="master_node.py" name="master_node" output="screen" /> -->
+
+    <include file="$(find main_node)/launch/xslocobot.launch" />
+
+    <!-- Avvia il service server per il rilevamento del messaggio utente -->
+    <node pkg="app_communication" type="get_user_message_srv.py" name="get_user_request_service" output="screen" />
+ 
+    <!-- Avvia il service server per la navigazione -->
+    <!-- <include file="$(find interbotix_xslocobot_nav)/launch/xslocobot_nav.launch" /> -->
+    <node pkg="people_finder" type="navigate_service.py" name="navigate_service_node" output="screen" />
+
+    <!-- Avvia il service server per il grasping -->
+    <node pkg="grasping" type="grasping_service.py" name="find_and_grasp_service" output="screen" />
+
+    <!-- Avvia il service server per l'handover -->
+    <node pkg="handover" type="handover_service.py" name="gripper_control_service" output="screen" />
+
+</launch>

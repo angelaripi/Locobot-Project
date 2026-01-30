@@ -1,0 +1,8 @@
+prefix=/home/locobot/LoCoBot_Thesis/locobot_ws/install
+
+Name: mqtt_server
+Description: Description of mqtt_server
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lmqtt_server
+Requires: message_generation message_runtime rospy std_msgs

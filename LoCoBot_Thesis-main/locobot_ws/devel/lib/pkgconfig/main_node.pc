@@ -1,0 +1,8 @@
+prefix=/home/locobot/LoCoBot_Thesis/locobot_ws/devel
+
+Name: main_node
+Description: Description of main_node
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

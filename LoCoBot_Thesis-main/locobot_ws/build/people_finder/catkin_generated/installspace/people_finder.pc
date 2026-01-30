@@ -1,0 +1,8 @@
+prefix=/home/locobot/LoCoBot_Thesis/locobot_ws/install
+
+Name: people_finder
+Description: Description of people_finder
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib 
+Requires: cv_bridge image_transport rospy sensor_msgs std_msgs cohan_msgs message_runtime

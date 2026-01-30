@@ -1,0 +1,8 @@
+prefix=/home/locobot/LoCoBot_Thesis/locobot_ws/devel
+
+Name: audio_player
+Description: Description of audio_player
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 
